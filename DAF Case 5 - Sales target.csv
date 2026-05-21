@@ -1,0 +1,61 @@
+,category,total_sales,sales_target,
+,clothing,13478,12000,
+,Electronics,11127,9000,
+,Furniture,8121,10400,
+,,,,
+,,,,
+,category,total_sales,sales_target,
+,Clothing,Saree,53511,
+,Clothing,Trousers,30039,
+,Clothing,Stole,18546,
+,Electronics,Printers,58252,
+,Electronics,Phones,46119,
+,Furniture,Bookcases,56861,
+,Furniture,Chairs,34222,
+,,,,
+,,,,
+,state,total_orders,,
+,Madhya Pradesh,101,,
+,Maharashtra,90,,
+,Rajasthan,32,,
+,Gujarat,27,,
+,Punjab,25,,
+,West Bengal,22,,
+,Uttar Pradesh,22,,
+,Delhi,22,,
+,Karnataka,21,,
+,Kerala,16,,
+,Bihar,16,,
+,Nagaland,15,,
+,Andhra Pradesh,15,,
+,Himachal Pradesh,14,,
+,Goa,14,,
+,Jammu and Kashmir,14,,
+,Haryana,14,,
+,Sikkim,12,,
+,Tamil Nadu,8,,
+,,,,
+,,,,
+category,sub_category,total_revenue,total_profit,profit_margin_category
+Electronics,Printers,58252,5964,Low Profit Margin
+Furniture,Bookcases,56861,4888,Low Profit Margin
+Clothing,Saree,53511,352,Low Profit Margin
+Electronics,Phones,46119,2207,Low Profit Margin
+Electronics,Electronic Games,39168,-1236,Low Profit Margin
+Furniture,Chairs,34222,577,Low Profit Margin
+Clothing,Trousers,30039,2847,Low Profit Margin
+Furniture,Tables,22614,-4011,Low Profit Margin
+Electronics,Accessories,21728,3559,Low Profit Margin
+Clothing,Stole,18546,2559,Low Profit Margin
+Clothing,Hankerchief,14608,2098,Low Profit Margin
+Furniture,Furnishings,13484,844,Low Profit Margin
+,,,,
+,,,,
+,category,,total_revenue,
+,Clothing,,53511,
+,Clothing,,30039,
+,Clothing,,18546,
+,Electronics,,58252,
+,Electronics,,46119,
+,Furniture,,56861,
+,Furniture,,34222,
